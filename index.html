@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AURELIUS — закрытый торговый клуб</title>
   <meta name="description" content="AURELIUS — закрытый торговый клуб для трейдеров и владельцев капитала. Сигналы с расчётом риска, алгоритмы, индикаторы и наставничество. Доступ по заявке.">
-  <meta name="theme-color" content="#07060a">
+  <meta name="theme-color" content="#101315">
   <!-- Черновая публикация: запрет индексации. После замены данных на реальные
        замените noindex, nofollow на index, follow. -->
   <meta name="robots" content="noindex, nofollow">
@@ -15,7 +15,7 @@
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="AURELIUS">
   <meta property="og:title" content="AURELIUS — закрытый торговый клуб">
-  <meta property="og:description" content="Не сигналы, а система. Закрытый клуб, где вход, стоп и доля риска рассчитываются до сделки.">
+  <meta property="og:description" content="Закрытый торговый клуб для трейдеров и владельцев капитала.">
   <meta property="og:image" content="assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -28,10 +28,8 @@
     Пока счётчика нет — блок остаётся закомментированным.
   -->
 
+  <link rel="preload" href="assets/colonnade.webp" as="image" fetchpriority="high">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 
   <script type="application/ld+json">
@@ -47,16 +45,11 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти к содержанию</a>
-  <div class="noise" aria-hidden="true"></div>
 
   <header class="header" id="header">
     <div class="container header__inner">
       <a class="brand" href="#top" aria-label="AURELIUS — на главную">
-        <svg class="brand__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-          <path d="M24 3 45 24 24 45 3 24 24 3Z" stroke="currentColor" stroke-width="1"/>
-          <path d="M24 11 37 24 24 37 11 24 24 11Z" stroke="currentColor" stroke-width="1" opacity=".45"/>
-          <path d="M24 16v16M16 24h16" stroke="currentColor" stroke-width="1"/>
-        </svg>
+        <svg class="brand__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M1 43 23 4h3L47 43H1Zm4-2h6l15-27-3-5Zm10 0h6l10-18-3-5Zm10 0h6l5-9-3-5Zm10 0h7l-4-6Z"/></svg>
         <span class="brand__text">
           <span class="brand__name">AURELIUS</span>
           <span class="brand__sub">Private Trading Club</span>
@@ -67,16 +60,16 @@
         <a href="#club">Клуб</a>
         <a href="#principles">Принципы</a>
         <a href="#desk">Продукты</a>
-        <a href="#record">Результаты</a>
+        <a href="#record">Сценарий</a>
         <a href="#circle">Отзывы</a>
-        <a href="#faq">FAQ</a>
+        <a href="#faq">Вопросы</a>
       </nav>
 
-      <a class="btn btn--ghost btn--small header__cta" href="https://t.me/" data-link="telegram" data-open-form target="_blank" rel="noopener">Запросить доступ</a>
+      <a class="btn btn--ghost btn--small header__cta" href="#access" data-open-form>Запросить доступ <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
 
       <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
-        <span></span>
-        <span></span>
+        <svg class="open" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h18M1 14h18"/></svg>
+        <svg class="close" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l12 12M4 16 16 4"/></svg>
       </button>
     </div>
   </header>
@@ -87,11 +80,11 @@
         <a href="#club">Клуб</a>
         <a href="#principles">Принципы</a>
         <a href="#desk">Продукты</a>
-        <a href="#record">Результаты</a>
+        <a href="#record">Сценарий</a>
         <a href="#circle">Отзывы</a>
-        <a href="#faq">FAQ</a>
+        <a href="#faq">Вопросы</a>
       </nav>
-      <a class="btn btn--primary" href="https://t.me/" data-link="telegram" data-open-form target="_blank" rel="noopener">Запросить доступ <span aria-hidden="true">→</span></a>
+      <a class="btn btn--primary" href="#access" data-open-form>Запросить доступ <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
       <p class="mobile-menu__note">Доступ по заявке. Без обещаний доходности.</p>
     </div>
   </div>
@@ -100,178 +93,52 @@
 
     <!-- ============ 01. ГЛАВНЫЙ ЭКРАН ============ -->
     <section class="hero" id="top">
-      <div class="hero__grid" aria-hidden="true"></div>
-      <div class="hero__glow" aria-hidden="true"></div>
-      <div class="hero__halo" aria-hidden="true"></div>
-
       <div class="container hero__inner">
         <div class="hero__copy">
-          <p class="eyebrow reveal">Private Trading Club · По заявке</p>
-          <!-- ГЛАВНЫЙ ЗАГОЛОВОК. Меняйте здесь. -->
-          <h1 class="reveal" style="--d:.08s">Капитал любит<br><em>тишину.</em></h1>
-          <!-- КОРОТКОЕ ОПИСАНИЕ КЛУБА ПОД ЗАГОЛОВКОМ. -->
-          <p class="hero__lead reveal" style="--d:.16s">AURELIUS — закрытое сообщество трейдеров и владельцев капитала. Сигналы с расчётом риска, торговые алгоритмы, индикаторы и наставничество — в одном контуре. Без шума, обещаний и азарта.</p>
-
-          <div class="hero__actions reveal" style="--d:.24s">
-            <a class="btn btn--primary" href="https://t.me/" data-link="telegram" data-open-form target="_blank" rel="noopener">Запросить доступ <span aria-hidden="true">→</span></a>
-            <a class="btn btn--ghost" href="#desk">Смотреть продукты</a>
+          <p class="eyebrow">Закрытый торговый клуб</p>
+          <h1>Капитал любит<br><span>тишину</span></h1>
+          <p class="hero__lead">В Aurelius трейдеры и владельцы капитала разбирают сделки, настраивают алгоритмы и рассчитывают риск до открытия позиции.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#access" data-open-form>Запросить доступ <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
+            <a class="explore" href="#desk">Продукты клуба <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 2v15m-6-6 6 6 6-6"/></svg></a>
           </div>
-
-          <p class="hero__micro reveal" style="--d:.3s">Не управляем средствами. Не обещаем доходность.</p>
+          <p class="hero__note">Клуб не управляет средствами и не гарантирует доходность.</p>
         </div>
-
-        <div class="hero__visual reveal" style="--d:.2s">
-          <div class="desk-card">
-            <div class="desk-card__top">
-              <span class="desk-card__label">Aurelius / Risk First</span>
-              <span class="desk-card__status"><i aria-hidden="true"></i>Private Desk</span>
-            </div>
-
-            <div class="desk-card__chart">
-              <svg id="heroChart" class="chart-svg" viewBox="0 0 640 340" role="img" aria-label="Схематичный график рынка: свечи, объёмы и линия тренда">
-                <defs>
-                  <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="#7a5af8" stop-opacity=".26"/>
-                    <stop offset="100%" stop-color="#7a5af8" stop-opacity="0"/>
-                  </linearGradient>
-                  <linearGradient id="lineGold" x1="0" y1="0" x2="1" y2="0">
-                    <stop offset="0%" stop-color="#c9a96a"/>
-                    <stop offset="50%" stop-color="#f0dfb8"/>
-                    <stop offset="100%" stop-color="#e6d3a3"/>
-                  </linearGradient>
-                </defs>
-
-                <g class="chart-grid" stroke="#ffffff" stroke-opacity=".055">
-                  <line x1="0" y1="60" x2="640" y2="60"/>
-                  <line x1="0" y1="120" x2="640" y2="120"/>
-                  <line x1="0" y1="180" x2="640" y2="180"/>
-                  <line x1="0" y1="240" x2="640" y2="240"/>
-                  <line x1="0" y1="300" x2="640" y2="300"/>
-                </g>
-                <g class="chart-grid" stroke="#ffffff" stroke-opacity=".035">
-                  <line x1="80" y1="0" x2="80" y2="340"/>
-                  <line x1="160" y1="0" x2="160" y2="340"/>
-                  <line x1="240" y1="0" x2="240" y2="340"/>
-                  <line x1="320" y1="0" x2="320" y2="340"/>
-                  <line x1="400" y1="0" x2="400" y2="340"/>
-                  <line x1="480" y1="0" x2="480" y2="340"/>
-                  <line x1="560" y1="0" x2="560" y2="340"/>
-                </g>
-
-                <path id="heroArea" class="trend-area" fill="url(#areaFill)"></path>
-                <g id="heroVolumes"></g>
-                <g id="heroCandles"></g>
-                <path id="heroTrend" class="trend-line" pathLength="1" fill="none" stroke="url(#lineGold)" stroke-width="1.8" stroke-linecap="round"></path>
-
-                <g id="heroLive" class="chart-live">
-                  <circle class="chart-live__ring" r="9"></circle>
-                  <circle class="chart-live__dot" r="3"></circle>
-                </g>
-
-                <line id="heroScan" class="scan-line" x1="0" y1="22" x2="0" y2="300"></line>
-                <text x="626" y="332" text-anchor="end" class="chart-note">СХЕМА</text>
-              </svg>
-            </div>
-
-            <div class="desk-card__bottom">
-              <div><span class="k">Принцип</span><span class="v">Риск до входа</span></div>
-              <div><span class="k">Ориентир риска</span><span class="v">1% на сделку</span></div>
-              <div><span class="k">Доступ</span><span class="v">По заявке</span></div>
-            </div>
-          </div>
-
-          <div class="float-card float-card--metals" aria-hidden="true">
-            <div class="float-card__head">
-              <span>XAUUSD</span>
-              <span class="float-card__tag">Metals</span>
-            </div>
-            <svg class="spark" viewBox="0 0 140 44" aria-hidden="true">
-              <path class="spark-line" pathLength="1" d="M2 36 L18 33 L30 35 L44 26 L58 29 L72 20 L86 23 L100 14 L114 17 L128 8 L138 10" fill="none" stroke="#c9a96a" stroke-width="1.4" stroke-linecap="round"/>
-              <circle class="spark-dot" cx="138" cy="10" r="2.4" fill="#e6d3a3"/>
-            </svg>
-            <div class="float-card__foot">
-              <span>Risk first</span>
-              <span>01</span>
-            </div>
-          </div>
-
-          <div class="float-card float-card--indices" aria-hidden="true">
-            <div class="float-card__head">
-              <span>US500</span>
-              <span class="float-card__tag">Indices</span>
-            </div>
-            <svg class="spark" viewBox="0 0 140 44" aria-hidden="true">
-              <path class="spark-line" pathLength="1" d="M2 30 L16 32 L30 24 L44 27 L58 18 L72 21 L86 12 L100 16 L114 8 L128 12 L138 5" fill="none" stroke="#8f78f0" stroke-width="1.4" stroke-linecap="round"/>
-              <circle class="spark-dot" cx="138" cy="5" r="2.4" fill="#b9a6ff"/>
-            </svg>
-            <div class="float-card__foot">
-              <span>Structure</span>
-              <span>02</span>
-            </div>
-          </div>
-        </div>
-
-        <ul class="hero-facts reveal" style="--d:.38s">
-          <li><span>01</span>Расчёт риска<br>до входа</li>
-          <li><span>02</span>Закрытый<br>контур</li>
-          <li><span>03</span>Доступ<br>по заявке</li>
-        </ul>
       </div>
+      <a class="scenario" href="#example">
+        <div class="container scenario__inner">
+          <div class="scenario__title">
+            <div><small>Учебный пример</small>Aurelius Desk</div>
+          </div>
+          <div><small>Инструмент</small>XAU/USD</div>
+          <div><small>Стоп</small>2 398,00</div>
+          <div><small>Вход</small>2 412,50</div>
+          <div><small>Цель</small>2 448,00</div>
+          <div><small>Риск</small>1,0 %</div>
+          <span><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></span>
+        </div>
+      </a>
     </section>
-
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker__track">
-        <div class="ticker__group">
-          <span class="ticker__item">EURUSD</span><span class="ticker__dot"></span>
-          <span class="ticker__item">XAUUSD</span><span class="ticker__dot"></span>
-          <span class="ticker__item">BTCUSD</span><span class="ticker__dot"></span>
-          <span class="ticker__item">US500</span><span class="ticker__dot"></span>
-          <span class="ticker__item">GER40</span><span class="ticker__dot"></span>
-          <span class="ticker__item">USDJPY</span><span class="ticker__dot"></span>
-          <span class="ticker__item">GBPUSD</span><span class="ticker__dot"></span>
-          <span class="ticker__item">NAS100</span><span class="ticker__dot"></span>
-        </div>
-        <div class="ticker__group">
-          <span class="ticker__item">EURUSD</span><span class="ticker__dot"></span>
-          <span class="ticker__item">XAUUSD</span><span class="ticker__dot"></span>
-          <span class="ticker__item">BTCUSD</span><span class="ticker__dot"></span>
-          <span class="ticker__item">US500</span><span class="ticker__dot"></span>
-          <span class="ticker__item">GER40</span><span class="ticker__dot"></span>
-          <span class="ticker__item">USDJPY</span><span class="ticker__dot"></span>
-          <span class="ticker__item">GBPUSD</span><span class="ticker__dot"></span>
-          <span class="ticker__item">NAS100</span><span class="ticker__dot"></span>
-        </div>
-      </div>
-    </div>
 
     <!-- ============ 02. О КЛУБЕ ============ -->
     <section class="section" id="club">
       <div class="container">
         <div class="section-head">
-          <div class="section-num reveal"><span>01</span><i aria-hidden="true"></i></div>
-          <div class="section-head__main reveal" style="--d:.06s">
-            <p class="eyebrow">The House</p>
-            <h2 class="section-title">Не клуб сигналов.<br><em>Частный торговый дом.</em></h2>
+          <div class="section-head__main">
+            <h2 class="section-title">Как устроен клуб</h2>
           </div>
-          <p class="section-head__lead reveal" style="--d:.12s">Закрытое место для тех, кто относится к рынку как к делу. Здесь не продают мечту — здесь выстраивают процесс.</p>
+          <p class="section-head__lead">До входа в сделку участник определяет допустимый риск. После закрытия позиции сравнивает результат с планом.</p>
         </div>
 
         <div class="about-grid">
-          <div class="about-copy reveal">
-            <p>AURELIUS создан для трейдеров и владельцев капитала, которым нужна система, а не очередной громкий чат. Мы соединяем аналитику, инструменты и риск-менеджмент в один понятный процесс: от идеи до закрытой сделки и разбора результата.</p>
-            <p>Мы верим, что капитал растёт не от громких прогнозов, а от дисциплины. Поэтому в основе клуба — правила, которые не меняются от настроения рынка.</p>
-
-            <ul class="mini-list">
-              <li><span>01</span>Сначала риск — потом прибыль</li>
-              <li><span>02</span>Прозрачность вместо обещаний</li>
-              <li><span>03</span>Закрытое сообщество вместо массового чата</li>
-            </ul>
+          <div class="about-copy">
+            <p>В клубе можно работать с готовыми сценариями или разбирать собственные сделки. Для каждого сценария команда объясняет выбор цены входа, стопа и цели.</p>
+            <p>После закрытия позиции участники обсуждают, какие условия сработали и когда решение разошлось с планом. Разборы проходят в закрытом сообществе.</p>
           </div>
 
-          <blockquote class="club-quote reveal" style="--d:.1s">
-            <span class="club-quote__mark" aria-hidden="true">“</span>
-            <p>Хорошая сделка начинается не с графика, а с вопроса: сколько я готов потерять?</p>
-            <footer>Принцип клуба</footer>
+          <blockquote class="club-quote">
+            <p>Какой суммой я готов рискнуть в этой сделке?</p>
+            <footer>Вопрос перед входом в позицию</footer>
           </blockquote>
         </div>
       </div>
@@ -281,75 +148,41 @@
     <section class="section section--divided" id="principles">
       <div class="container">
         <div class="section-head">
-          <div class="section-num reveal"><span>02</span><i aria-hidden="true"></i></div>
-          <div class="section-head__main reveal" style="--d:.06s">
-            <p class="eyebrow">The Principles</p>
-            <h2 class="section-title">Почему участники<br><em>остаются.</em></h2>
+          <div class="section-head__main">
+            <h2 class="section-title">Принципы работы</h2>
           </div>
-          <p class="section-head__lead reveal" style="--d:.12s">Шесть принципов, на которых держится клуб. Без них любой результат — случайность.</p>
+          <p class="section-head__lead">В каждом сценарии указаны условия входа и выхода. Решение об открытии позиции принимает участник.</p>
         </div>
 
         <div class="principles-grid">
-          <article class="principle reveal">
-            <span class="principle__num">01</span>
-            <svg class="principle__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M12 3 19.5 6v5.4c0 4.4-3.1 8.2-7.5 9.6-4.4-1.4-7.5-5.2-7.5-9.6V6L12 3Z"/>
-              <path d="m8.8 12 2.1 2.1 4.3-4.3"/>
-            </svg>
-            <h3>Риск до сделки</h3>
-            <p>Сначала расчёт, потом вход. Стоп и доля риска известны до нажатия кнопки.</p>
+          <article class="principle">
+            <h3>Риск до входа</h3>
+            <p>В сценарии указаны уровень стопа и доля капитала под риском.</p>
           </article>
 
-          <article class="principle reveal" style="--d:.05s">
-            <span class="principle__num">02</span>
-            <svg class="principle__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/>
-              <circle cx="12" cy="12" r="2.8"/>
-            </svg>
-            <h3>Прозрачная логика</h3>
-            <p>У каждой рекомендации есть обоснование. Вы понимаете, почему, а не просто что.</p>
+          <article class="principle">
+            <h3>Обоснование сделки</h3>
+            <p>Разбираем, почему выбраны именно эти цены входа и выхода.</p>
           </article>
 
-          <article class="principle reveal" style="--d:.1s">
-            <span class="principle__num">03</span>
-            <svg class="principle__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <rect x="4.5" y="10" width="15" height="11" rx="1.5"/>
-              <path d="M8 10V7.5a4 4 0 0 1 8 0V10"/>
-            </svg>
-            <h3>Закрытый контур</h3>
-            <p>Ограниченное число участников. Доступ по заявке, а не по кнопке «купить».</p>
+          <article class="principle">
+            <h3>Участие по заявке</h3>
+            <p>Перед вступлением обсуждаем опыт и цели каждого участника.</p>
           </article>
 
-          <article class="principle reveal" style="--d:.15s">
-            <span class="principle__num">04</span>
-            <svg class="principle__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="m12 3 9 5-9 5-9-5 9-5Z"/>
-              <path d="m3 12 9 5 9-5"/>
-              <path d="m3 16 9 5 9-5"/>
-            </svg>
-            <h3>Система, а не прогнозы</h3>
-            <p>Аналитика, алгоритмы и риск-менеджмент собраны в один процесс.</p>
+          <article class="principle">
+            <h3>Правила торговли</h3>
+            <p>Алгоритмы открывают и закрывают позиции по заранее заданным условиям.</p>
           </article>
 
-          <article class="principle reveal" style="--d:.2s">
-            <span class="principle__num">05</span>
-            <svg class="principle__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/>
-            </svg>
-            <h3>Среда без шума</h3>
-            <p>Никаких криков о «сигнале века». Только сдержанные разборы и факты.</p>
+          <article class="principle">
+            <h3>Разборы в группе</h3>
+            <p>В закрытом сообществе обсуждаем планы сделок и причины отклонений от них.</p>
           </article>
 
-          <article class="principle reveal" style="--d:.25s">
-            <span class="principle__num">06</span>
-            <svg class="principle__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <circle cx="9" cy="8" r="3.2"/>
-              <path d="M2.5 20c0-3.6 2.9-6.5 6.5-6.5s6.5 2.9 6.5 6.5"/>
-              <path d="M16 5.2a3.2 3.2 0 0 1 0 6.1"/>
-              <path d="M17.5 13.8c2.4.6 4 2.8 4 5.4"/>
-            </svg>
-            <h3>Сопровождение</h3>
-            <p>Вопросы по сделкам и инструментам решаются внутри клуба, а не в очереди поддержки.</p>
+          <article class="principle">
+            <h3>Помощь с инструментами</h3>
+            <p>Вопросы об индикаторах и расчёте риска можно задать команде клуба.</p>
           </article>
         </div>
       </div>
@@ -359,193 +192,108 @@
     <section class="section section--divided" id="desk">
       <div class="container">
         <div class="section-head">
-          <div class="section-num reveal"><span>03</span><i aria-hidden="true"></i></div>
-          <div class="section-head__main reveal" style="--d:.06s">
-            <p class="eyebrow">The Desk</p>
-            <h2 class="section-title">Четыре направления.<br><em>Один контур.</em></h2>
+          <div class="section-head__main">
+            <h2 class="section-title">Продукты клуба</h2>
           </div>
-          <p class="section-head__lead reveal" style="--d:.12s">Можно начать с одного продукта. Можно собрать полный набор — под ваш опыт, капитал и ритм.</p>
+          <p class="section-head__lead">Выберите один продукт или сочетайте несколько. Условия участия обсудим до оплаты.</p>
         </div>
 
         <!-- ПРОДУКТЫ. Названия, описания, списки и кнопки — внутри карточек. -->
         <div class="products-grid">
-          <article class="product product--featured reveal">
-            <div class="product__head">
-              <span class="product__num">01</span>
-              <span class="product__tag">Флагман</span>
-            </div>
+          <article class="product" id="product-desk">
             <h3 class="product__name">Aurelius Desk</h3>
             <p class="product__subtitle">Сигналы с расчётом риска</p>
-            <p class="product__text">Готовые сценарии по валютным парам, металлам и индексам. В каждом — точка входа, стоп, цель и доля риска. Без призывов «входить сейчас».</p>
+            <p class="product__text">Сценарии сделок по валютным парам, металлам и индексам. Участник сам решает, открывать ли позицию.</p>
             <ul class="product__list">
               <li>Вход, стоп и цель в одном сообщении</li>
-              <li>Риск на сделку — до 1% капитала</li>
+              <li>Риск на сделку — до 1 % капитала</li>
               <li>Разбор закрытых позиций</li>
             </ul>
             <div class="product__foot">
-              <span>Условия — по запросу</span>
-              <a class="product__link" href="https://t.me/" data-link="telegram" data-open-form target="_blank" rel="noopener">Обсудить формат <span aria-hidden="true">→</span></a>
+              <a class="product__link" href="#access" data-open-form>Обсудить формат <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
             </div>
           </article>
 
-          <article class="product reveal" style="--d:.06s">
-            <div class="product__head">
-              <span class="product__num">02</span>
-              <span class="product__tag">Алгоритмы</span>
-            </div>
+          <article class="product" id="product-quant">
             <h3 class="product__name">Aurelius Quant</h3>
             <p class="product__subtitle">Торговые алгоритмы</p>
-            <p class="product__text">Автоматические стратегии для дисциплины и скорости. Настраиваем под ваш риск-профиль и сопровождаем после запуска.</p>
+            <p class="product__text">Настраиваем автоматические стратегии под ваш риск-профиль и помогаем следить за их работой.</p>
             <ul class="product__list">
-              <li>Работают по регламенту, без эмоций</li>
+              <li>Заданные правила входа и выхода</li>
               <li>Настройка под ваш капитал</li>
               <li>Сопровождение и отчётность</li>
             </ul>
             <div class="product__foot">
-              <span>Условия — по запросу</span>
-              <a class="product__link" href="https://t.me/" data-link="telegram" data-open-form target="_blank" rel="noopener">Обсудить формат <span aria-hidden="true">→</span></a>
+              <a class="product__link" href="#access" data-open-form>Обсудить формат <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
             </div>
           </article>
 
-          <article class="product reveal" style="--d:.12s">
-            <div class="product__head">
-              <span class="product__num">03</span>
-              <span class="product__tag">Инструменты</span>
-            </div>
+          <article class="product" id="product-terminal">
             <h3 class="product__name">Aurelius Terminal</h3>
             <p class="product__subtitle">Индикаторы и панель риска</p>
-            <p class="product__text">Набор инструментов для собственного терминала: структура рынка, уровни и контроль риска в одном окне.</p>
+            <p class="product__text">В торговом терминале можно видеть уровни цены и рассчитать объём позиции до сделки.</p>
             <ul class="product__list">
               <li>Индикаторы для MT4 и MT5</li>
               <li>Панель расчёта лота</li>
               <li>Инструкция по установке</li>
             </ul>
             <div class="product__foot">
-              <span>Условия — по запросу</span>
-              <a class="product__link" href="https://t.me/" data-link="telegram" data-open-form target="_blank" rel="noopener">Обсудить формат <span aria-hidden="true">→</span></a>
+              <a class="product__link" href="#access" data-open-form>Обсудить формат <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
             </div>
           </article>
 
-          <article class="product reveal" style="--d:.18s">
-            <div class="product__head">
-              <span class="product__num">04</span>
-              <span class="product__tag">Наставничество</span>
-            </div>
+          <article class="product" id="product-circle">
             <h3 class="product__name">Aurelius Circle</h3>
             <p class="product__subtitle">Разборы и персональный план</p>
-            <p class="product__text">Закрытые встречи, разбор сделок и персональный план. Для тех, кто хочет не просто получать сигналы, а понимать логику.</p>
+            <p class="product__text">На закрытых встречах разбираем ваши сделки и составляем индивидуальный план работы.</p>
             <ul class="product__list">
               <li>Еженедельные разборы</li>
               <li>Персональный риск-профиль</li>
               <li>Обратная связь по вашим сделкам</li>
             </ul>
             <div class="product__foot">
-              <span>Условия — по запросу</span>
-              <a class="product__link" href="https://t.me/" data-link="telegram" data-open-form target="_blank" rel="noopener">Обсудить формат <span aria-hidden="true">→</span></a>
+              <a class="product__link" href="#access" data-open-form>Обсудить формат <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ 05. РЕЗУЛЬТАТЫ ============ -->
+    <!-- ============ 05. СЦЕНАРИЙ ============ -->
     <section class="section section--divided" id="record">
       <div class="container">
         <div class="section-head">
-          <div class="section-num reveal"><span>04</span><i aria-hidden="true"></i></div>
-          <div class="section-head__main reveal" style="--d:.06s">
-            <p class="eyebrow">The Record</p>
-            <h2 class="section-title">Результаты,<br><em>которые можно проверить.</em></h2>
+          <div class="section-head__main">
+            <h2 class="section-title">Сценарий XAU/USD</h2>
           </div>
-          <p class="section-head__lead reveal" style="--d:.12s">Мы не публикуем обещания доходности. Полная история сделок, журнал рисков и разборы доступны участникам клуба.</p>
+          <p class="section-head__lead">Учебный пример из Aurelius Desk. На шкале отмечены три цены из одного сценария покупки золота.</p>
         </div>
 
-        <!-- ЦИФРЫ РАЗДЕЛА «РЕЗУЛЬТАТЫ». Значение меняется в data-count, подпись — в metric__label. -->
-        <div class="metrics">
-          <div class="metric reveal">
-            <div class="metric__num"><span data-count="4">4</span></div>
-            <div class="metric__label">Направления</div>
-          </div>
-          <div class="metric reveal" style="--d:.05s">
-            <div class="metric__num"><span data-count="1">1</span><span>%</span></div>
-            <div class="metric__label">Ориентир риска на сделку</div>
-          </div>
-          <div class="metric reveal" style="--d:.1s">
-            <div class="metric__num">24/7</div>
-            <div class="metric__label">Доступ к материалам</div>
-          </div>
-          <div class="metric reveal" style="--d:.15s">
-            <div class="metric__num"><span data-count="1">1</span></div>
-            <div class="metric__label">Персональный куратор</div>
+        <div class="record-grid" id="example">
+          <figure class="levels" aria-labelledby="levels-title">
+            <figcaption id="levels-title">XAU/USD <span>Покупка · цены в долларах США</span></figcaption>
+            <!-- (2412,50 − 2398) / (2448 − 2398) = 29 % ширины шкалы. -->
+            <div class="scale" style="--entry: 29%">
+              <div class="level level--stop">Стоп<strong>2 398,00</strong></div>
+              <div class="level level--entry">Вход<strong>2 412,50</strong></div>
+              <div class="level level--target">Цель<strong>2 448,00</strong></div>
+            </div>
+            <p>От цены входа до стопа — 14,50 доллара, до цели — 35,50. Шкала показывает план сделки. Фактический результат здесь не указан.</p>
+          </figure>
+          <div class="ticket">
+            <h3>Параметры сделки</h3>
+            <dl>
+              <div><dt>Риск от капитала</dt><dd>1,0 %</dd></div>
+              <div><dt>Расстояние до стопа</dt><dd>14,50</dd></div>
+              <div><dt>Расстояние до цели</dt><dd>35,50</dd></div>
+              <div><dt>Риск к потенциальной прибыли</dt><dd>1 : 2,45</dd></div>
+            </dl>
+            <a class="ticket__link" href="#access" data-open-form data-product="Aurelius Desk">Обсудить Aurelius Desk <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
           </div>
         </div>
+        <p class="terms-note">Полную историю сделок и разборы видят участники клуба. Возможность круглосуточного доступа к материалам и работы с персональным куратором уточняйте при знакомстве.</p>
 
-        <div class="record-grid">
-          <div class="panel record-panel reveal">
-            <div class="panel__head">
-              <span>Aurelius Record</span>
-              <span class="panel__tag">Иллюстрация</span>
-            </div>
-
-            <svg class="chart-svg record-chart" viewBox="0 0 720 320" role="img" aria-label="Иллюстративный график, не являющийся отчётом о доходности">
-              <defs>
-                <linearGradient id="recordArea" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#7a5af8" stop-opacity=".24"/>
-                  <stop offset="100%" stop-color="#7a5af8" stop-opacity="0"/>
-                </linearGradient>
-                <linearGradient id="recordLine" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0%" stop-color="#8a6b34"/>
-                  <stop offset="50%" stop-color="#e6d3a3"/>
-                  <stop offset="100%" stop-color="#c9a96a"/>
-                </linearGradient>
-              </defs>
-
-              <g stroke="#ffffff" stroke-opacity=".05">
-                <line x1="0" y1="60" x2="720" y2="60"/>
-                <line x1="0" y1="120" x2="720" y2="120"/>
-                <line x1="0" y1="180" x2="720" y2="180"/>
-                <line x1="0" y1="240" x2="720" y2="240"/>
-              </g>
-
-              <path class="chart-area" d="M0 280 C40 278 60 266 96 270 C132 274 150 246 186 250 C222 254 240 222 276 228 C312 234 332 196 368 184 C404 172 424 192 460 166 C496 140 516 148 552 120 C588 92 620 100 652 74 C678 54 700 50 720 44 L720 320 L0 320 Z" fill="url(#recordArea)"/>
-              <path class="chart-line" d="M0 280 C40 278 60 266 96 270 C132 274 150 246 186 250 C222 254 240 222 276 228 C312 234 332 196 368 184 C404 172 424 192 460 166 C496 140 516 148 552 120 C588 92 620 100 652 74 C678 54 700 50 720 44" fill="none" stroke="url(#recordLine)" stroke-width="2" stroke-linecap="round"/>
-
-              <g class="chart-points" fill="#07060a" stroke="#e6d3a3" stroke-width="1.4">
-                <circle cx="186" cy="250" r="3.6"/>
-                <circle cx="368" cy="184" r="3.6"/>
-                <circle cx="552" cy="120" r="3.6"/>
-              </g>
-            </svg>
-
-            <p class="panel__caption">Иллюстрация. Не является отчётом о доходности. Реальная история сделок доступна участникам клуба.</p>
-          </div>
-
-          <div class="panel ticket reveal" style="--d:.1s">
-            <div class="panel__head">
-              <span>Формат сигнала</span>
-              <span class="panel__tag panel__tag--gold">Пример</span>
-            </div>
-
-            <div class="ticket__pair">
-              <span class="ticket__symbol">XAUUSD</span>
-              <span class="ticket__dir">Long</span>
-            </div>
-
-            <div class="ticket__rows">
-              <div class="ticket__row"><span>Вход</span><strong>2 412.50</strong></div>
-              <div class="ticket__row"><span>Стоп</span><strong>2 398.00</strong></div>
-              <div class="ticket__row"><span>Цель</span><strong>2 448.00</strong></div>
-              <div class="ticket__row"><span>Риск</span><strong>1.0%</strong></div>
-              <div class="ticket__row"><span>Соотношение</span><strong>1 : 2.4</strong></div>
-            </div>
-
-            <p class="panel__caption">Пример оформления. Не является рекомендацией.</p>
-
-            <a class="ticket__link" href="https://t.me/" data-link="telegram" data-open-form data-product="Aurelius Desk" target="_blank" rel="noopener">Получить доступ <span aria-hidden="true">→</span></a>
-          </div>
-        </div>
-
-        <p class="record-note reveal"><span aria-hidden="true"></span>Торговля на финансовых рынках связана с риском потери капитала. Прошлые результаты не гарантируют будущих.</p>
+        <p class="record-note"><span aria-hidden="true"></span>Торговля на финансовых рынках связана с риском потери капитала. Прошлые результаты не гарантируют будущих.</p>
       </div>
     </section>
 
@@ -553,42 +301,31 @@
     <section class="section section--divided" id="circle">
       <div class="container">
         <div class="section-head">
-          <div class="section-num reveal"><span>05</span><i aria-hidden="true"></i></div>
-          <div class="section-head__main reveal" style="--d:.06s">
-            <p class="eyebrow">The Circle</p>
-            <h2 class="section-title">Голоса<br><em>клуба.</em></h2>
+          <div class="section-head__main">
+            <h2 class="section-title">Отзывы о клубе</h2>
           </div>
-          <p class="section-head__lead reveal" style="--d:.12s">Сдержанные отзывы о процессе, а не о прибыли. Именно так выглядит среда, в которой хочется остаться.</p>
+          <p class="section-head__lead">Здесь показаны образцы оформления. Реальные отзывы участников пока не опубликованы.</p>
         </div>
 
-        <p class="demo-note reveal">Ниже — примеры оформления. Перед публикацией замените их на реальные отзывы участников.</p>
-
-        <!-- ОТЗЫВЫ. Замените демонстрационные тексты на реальные и удалите строку demo-note выше. -->
         <div class="reviews-grid">
-          <article class="review reveal">
-            <span class="review__mark" aria-hidden="true">“</span>
+          <article class="review">
             <p>Раньше я открывал сделки на эмоциях. Здесь первым делом спрашивают про риск — и это меняет всё.</p>
             <footer>
-              <span class="review__avatar">01</span>
-              <span class="review__author"><strong>Участник клуба</strong><small>Направление DESK</small></span>
+              Пример отзыва об Aurelius Desk
             </footer>
           </article>
 
-          <article class="review reveal" style="--d:.06s">
-            <span class="review__mark" aria-hidden="true">“</span>
+          <article class="review">
             <p>Ценю тишину. Нет сотни сообщений в день и давления. Есть разбор, понятный план и уважение к капиталу.</p>
             <footer>
-              <span class="review__avatar">02</span>
-              <span class="review__author"><strong>Участник клуба</strong><small>Направление CIRCLE</small></span>
+              Пример отзыва об Aurelius Circle
             </footer>
           </article>
 
-          <article class="review reveal" style="--d:.12s">
-            <span class="review__mark" aria-hidden="true">“</span>
+          <article class="review">
             <p>Алгоритмы закрыли мою главную проблему — дисциплину. Я перестал спорить с рынком и начал следовать плану.</p>
             <footer>
-              <span class="review__avatar">03</span>
-              <span class="review__author"><strong>Участник клуба</strong><small>Направление QUANT</small></span>
+              Пример отзыва об Aurelius Quant
             </footer>
           </article>
         </div>
@@ -599,35 +336,33 @@
     <section class="section section--divided" id="access">
       <div class="container">
         <div class="section-head">
-          <div class="section-num reveal"><span>06</span><i aria-hidden="true"></i></div>
-          <div class="section-head__main reveal" style="--d:.06s">
-            <p class="eyebrow">Access</p>
-            <h2 class="section-title">Три шага<br><em>до доступа.</em></h2>
+          <div class="section-head__main">
+            <h2 class="section-title">Как вступить в клуб</h2>
           </div>
-          <p class="section-head__lead reveal" style="--d:.12s">Без длинных анкет и автопродлений. Сначала — разговор, потом решение.</p>
+          <p class="section-head__lead">В заявке достаточно имени и способа связи. На встрече обсудим ваш опыт и подходящий формат участия.</p>
         </div>
 
         <div class="steps">
-          <article class="step reveal">
+          <article class="step">
             <span class="step__num">01</span>
             <h3>Заявка</h3>
-            <p>Оставьте запрос в Telegram. Коротко расскажите о себе, опыте и задаче.</p>
+            <p>Заполните форму. Укажите имя и Telegram или телефон.</p>
           </article>
-          <article class="step reveal" style="--d:.06s">
+          <article class="step">
             <span class="step__num">02</span>
             <h3>Знакомство</h3>
-            <p>Обсуждаем цели, капитал и формат участия. Подбираем направление без давления.</p>
+            <p>Обсудим ваши цели и подберём продукты клуба.</p>
           </article>
-          <article class="step reveal" style="--d:.12s">
+          <article class="step">
             <span class="step__num">03</span>
             <h3>Доступ</h3>
-            <p>После согласования открываем доступ к выбранным продуктам и куратору.</p>
+            <p>Согласуем условия и откроем доступ к выбранным продуктам.</p>
           </article>
         </div>
 
-        <div class="access-cta reveal">
-          <a class="btn btn--primary" href="https://t.me/" data-link="telegram" data-open-form target="_blank" rel="noopener">Запросить доступ <span aria-hidden="true">→</span></a>
-          <span>Ответим в Telegram и предложим удобное время для разговора.</span>
+        <div class="access-cta">
+          <a class="btn btn--primary" href="#access" data-open-form>Запросить доступ <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
+          <span>Свяжемся с вами и договоримся о времени разговора.</span>
         </div>
       </div>
     </section>
@@ -637,18 +372,17 @@
       <div class="container">
         <div class="faq-grid">
           <div class="faq-intro">
-            <div class="section-num reveal"><span>07</span><i aria-hidden="true"></i></div>
-            <p class="eyebrow reveal" style="--d:.04s">Questions</p>
-            <h2 class="section-title reveal" style="--d:.08s">Частые<br><em>вопросы.</em></h2>
-            <p class="faq-intro__text reveal" style="--d:.12s">Не нашли ответ? Напишите в Telegram — обсудим лично, без скриптов и продаж.</p>
-            <a class="btn btn--ghost btn--small reveal" style="--d:.16s" href="https://t.me/" data-link="telegram" target="_blank" rel="noopener">Написать в Telegram</a>
+            <h2 class="section-title">Частые вопросы</h2>
+            <p class="faq-intro__text">Остались вопросы об участии?</p>
+            <a class="btn btn--ghost btn--small" href="#access" data-open-form data-fallback>Задать вопрос в заявке</a>
+            <a class="btn btn--ghost btn--small" href="https://t.me/" data-link="telegram" target="_blank" rel="noopener">Написать в Telegram</a>
           </div>
 
-          <div class="faq-list reveal" style="--d:.08s">
+          <div class="faq-list">
             <div class="faq__item is-open">
               <button class="faq__button" type="button" aria-expanded="true" aria-controls="faq1">
-                AURELIUS — это финансовый совет?
-                <span class="faq__icon" aria-hidden="true"></span>
+                Клуб даёт индивидуальные инвестиционные рекомендации?
+                <svg class="faq__icon" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h14M10 3v14"/></svg>
               </button>
               <div class="faq__panel" id="faq1" role="region">
                 <div class="faq__panel-inner">
@@ -660,7 +394,7 @@
             <div class="faq__item">
               <button class="faq__button" type="button" aria-expanded="false" aria-controls="faq2">
                 Вы управляете средствами?
-                <span class="faq__icon" aria-hidden="true"></span>
+                <svg class="faq__icon" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h14M10 3v14"/></svg>
               </button>
               <div class="faq__panel" id="faq2" role="region">
                 <div class="faq__panel-inner">
@@ -672,11 +406,11 @@
             <div class="faq__item">
               <button class="faq__button" type="button" aria-expanded="false" aria-controls="faq3">
                 Нужен ли опыт в трейдинге?
-                <span class="faq__icon" aria-hidden="true"></span>
+                <svg class="faq__icon" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h14M10 3v14"/></svg>
               </button>
               <div class="faq__panel" id="faq3" role="region">
                 <div class="faq__panel-inner">
-                  <p>Не обязательно. Формат подбирается на знакомстве: от инструментов и сигналов до наставничества. Важно не количество лет за графиком, а готовность следовать правилам.</p>
+                  <p>Не обязательно. Формат подбирается на знакомстве: от инструментов и сигналов до наставничества. На встрече обсудим, какие инструменты вам уже знакомы.</p>
                 </div>
               </div>
             </div>
@@ -684,7 +418,7 @@
             <div class="faq__item">
               <button class="faq__button" type="button" aria-expanded="false" aria-controls="faq4">
                 Какой капитал нужен для участия?
-                <span class="faq__icon" aria-hidden="true"></span>
+                <svg class="faq__icon" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h14M10 3v14"/></svg>
               </button>
               <div class="faq__panel" id="faq4" role="region">
                 <div class="faq__panel-inner">
@@ -696,11 +430,11 @@
             <div class="faq__item">
               <button class="faq__button" type="button" aria-expanded="false" aria-controls="faq5">
                 Что входит в участие?
-                <span class="faq__icon" aria-hidden="true"></span>
+                <svg class="faq__icon" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h14M10 3v14"/></svg>
               </button>
               <div class="faq__panel" id="faq5" role="region">
                 <div class="faq__panel-inner">
-                  <p>Выбранные продукты, доступ к закрытому сообществу, разборы и поддержка куратора. Конкретный состав фиксируется до оплаты.</p>
+                  <p>Выбранные продукты, доступ к закрытому сообществу и разборы сделок. Конкретный состав фиксируется до оплаты.</p>
                 </div>
               </div>
             </div>
@@ -708,11 +442,11 @@
             <div class="faq__item">
               <button class="faq__button" type="button" aria-expanded="false" aria-controls="faq6">
                 Можно ли выйти из клуба?
-                <span class="faq__icon" aria-hidden="true"></span>
+                <svg class="faq__icon" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h14M10 3v14"/></svg>
               </button>
               <div class="faq__panel" id="faq6" role="region">
                 <div class="faq__panel-inner">
-                  <p>Да. Условия и сроки зависят от выбранного формата, они фиксируются до оплаты. Никаких скрытых автопродлений.</p>
+                  <p>Да. Условия и сроки зависят от выбранного формата, они фиксируются до оплаты. Уточните порядок продления при выборе продукта.</p>
                 </div>
               </div>
             </div>
@@ -720,7 +454,7 @@
             <div class="faq__item">
               <button class="faq__button" type="button" aria-expanded="false" aria-controls="faq7">
                 Почему доступ по заявке?
-                <span class="faq__icon" aria-hidden="true"></span>
+                <svg class="faq__icon" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h14M10 3v14"/></svg>
               </button>
               <div class="faq__panel" id="faq7" role="region">
                 <div class="faq__panel-inner">
@@ -736,13 +470,11 @@
     <!-- ============ 09. ФИНАЛЬНЫЙ ПРИЗЫВ ============ -->
     <section class="invitation" id="invitation">
       <div class="container">
-        <div class="invitation__panel reveal">
-          <div class="invitation__glow" aria-hidden="true"></div>
-          <p class="eyebrow">Invitation</p>
-          <h2>Доступ<br><em>по приглашению.</em></h2>
-          <p class="invitation__text">Если вам близок подход «сначала риск, потом прибыль» — начните с короткого разговора. Мы расскажем, как устроен клуб, и предложим формат.</p>
-          <a class="btn btn--primary btn--large" href="https://t.me/" data-link="telegram" data-open-form target="_blank" rel="noopener">Запросить доступ <span aria-hidden="true">→</span></a>
-          <p class="invitation__note">Без обязательств. Без обещаний доходности.</p>
+        <div class="invitation__panel">
+          <h2>Знакомство с Aurelius</h2>
+          <p class="invitation__text">Расскажите, как вы торгуете и что хотите разобрать. Мы покажем, какие инструменты клуба подойдут для вашей задачи.</p>
+          <a class="btn btn--primary btn--large" href="#access" data-open-form>Запросить доступ <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
+          <p class="invitation__note">Заявка ни к чему не обязывает</p>
         </div>
       </div>
     </section>
@@ -755,18 +487,15 @@
       <div class="footer__grid">
         <div class="footer__brand">
           <a class="brand" href="#top" aria-label="AURELIUS — на главную">
-            <svg class="brand__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-              <path d="M24 3 45 24 24 45 3 24 24 3Z" stroke="currentColor" stroke-width="1"/>
-              <path d="M24 11 37 24 24 37 11 24 24 11Z" stroke="currentColor" stroke-width="1" opacity=".45"/>
-              <path d="M24 16v16M16 24h16" stroke="currentColor" stroke-width="1"/>
-            </svg>
+            <svg class="brand__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M1 43 23 4h3L47 43H1Zm4-2h6l15-27-3-5Zm10 0h6l10-18-3-5Zm10 0h6l5-9-3-5Zm10 0h7l-4-6Z"/></svg>
             <span class="brand__text">
               <span class="brand__name">AURELIUS</span>
               <span class="brand__sub">Private Trading Club</span>
             </span>
           </a>
-          <p class="footer__about">Закрытый торговый клуб для тех, кто ценит систему, тишину и капитал.</p>
+          <p class="footer__about">Закрытый торговый клуб для трейдеров и владельцев капитала</p>
           <div class="footer__contacts">
+            <a href="#access" data-open-form data-fallback>Запросить доступ</a>
             <a href="https://t.me/" data-link="telegram" target="_blank" rel="noopener">Telegram</a>
             <a href="mailto:hello@example.com" data-link="email">Email</a>
           </div>
@@ -776,16 +505,16 @@
           <h3>Навигация</h3>
           <a href="#club">О клубе</a>
           <a href="#principles">Принципы</a>
-          <a href="#record">Результаты</a>
+          <a href="#record">Сценарий</a>
           <a href="#circle">Отзывы</a>
         </div>
 
         <div class="footer__col">
           <h3>Продукты</h3>
-          <a href="#desk">Aurelius Desk</a>
-          <a href="#desk">Aurelius Quant</a>
-          <a href="#desk">Aurelius Terminal</a>
-          <a href="#desk">Aurelius Circle</a>
+          <a href="#product-desk">Aurelius Desk</a>
+          <a href="#product-quant">Aurelius Quant</a>
+          <a href="#product-terminal">Aurelius Terminal</a>
+          <a href="#product-circle">Aurelius Circle</a>
         </div>
 
         <div class="footer__col">
@@ -811,11 +540,10 @@
     <div class="modal__overlay" data-modal-close></div>
 
     <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="accessModalTitle">
-      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть форму">×</button>
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть форму"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l12 12M4 16 16 4"/></svg></button>
 
-      <p class="eyebrow">Access Request</p>
       <h2 class="modal__title" id="accessModalTitle">Запросить доступ</h2>
-      <p class="modal__lead">Оставьте контакты. Ответим, зададим пару вопросов и предложим формат участия.</p>
+      <p class="modal__lead">Укажите имя и способ связи. Мы договоримся с вами о времени разговора.</p>
 
       <form class="access-form" id="accessForm" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="9834b083-4b38-42ea-8a05-a8468bcee9bd">
@@ -826,12 +554,12 @@
 
         <div class="field">
           <label for="accessName">Имя</label>
-          <input id="accessName" name="name" type="text" required autocomplete="name" placeholder="Как к вам обращаться">
+          <input id="accessName" name="name" type="text" required autocomplete="name" placeholder="Ваше имя">
         </div>
 
         <div class="field">
           <label for="accessContact">Telegram или телефон</label>
-          <input id="accessContact" name="contact" type="text" required autocomplete="tel" placeholder="@username или +7 900 000-00-00">
+          <input id="accessContact" name="contact" type="text" required autocomplete="tel" placeholder="@username или номер">
         </div>
 
         <div class="field">
@@ -849,20 +577,20 @@
           <span>Согласен с <a href="legal.html#privacy" target="_blank" rel="noopener">политикой конфиденциальности</a></span>
         </label>
 
-        <button class="btn btn--primary access-form__submit" type="submit">Отправить заявку <span aria-hidden="true">→</span></button>
+        <button class="btn btn--primary access-form__submit" type="submit">Отправить заявку <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></button>
         <p class="access-form__status" id="accessStatus" role="status" aria-live="polite"></p>
       </form>
 
       <div class="access-form__success" id="accessSuccess" hidden>
-        <span class="access-form__check" aria-hidden="true">✓</span>
+        <span class="access-form__check" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l5 5 9-10"/></svg></span>
         <h3>Заявка отправлена</h3>
-        <p>Спасибо. Мы свяжемся с вами в Telegram или на указанную почту.</p>
+        <p>Спасибо. Свяжемся с вами по указанным контактам.</p>
         <button class="btn btn--ghost" type="button" data-modal-close>Закрыть</button>
       </div>
     </div>
   </div>
 
-  <button class="to-top" id="toTop" type="button" aria-label="Наверх">↑</button>
+  <button class="to-top" id="toTop" type="button" aria-label="Наверх"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18V2M4 8l6-6 6 6"/></svg></button>
 
   <script src="js/script.js"></script>
 </body>
